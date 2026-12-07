@@ -6,22 +6,22 @@
 	url = https://github.com/berkeley-abc/abc-zz.git
 [submodule "pyzz"]
 	path = pyzz
-	url = https://github.com/mmicko/pyzz.git
+	url = https://github.com/super-prove-py3/pyzz.git
 [submodule "pywrapper"]
 	path = pywrapper
-	url = https://github.com/mmicko/pywrapper.git
+	url = https://github.com/super-prove-py3/pywrapper.git
 [submodule "cmake"]
 	path = cmake
-	url = https://github.com/mmicko/pyabc-cmake.git
+	url = https://github.com/super-prove-py3/pyabc-cmake.git
 [submodule "pyliveness"]
 	path = pyliveness
-	url = https://github.com/mmicko/pyliveness.git
+	url = https://github.com/super-prove-py3/pyliveness.git
 [submodule "pyaig"]
 	path = pyaig
-	url = https://github.com/mmicko/pyaig.git
+	url = https://github.com/super-prove-py3/pyaig.git
 [submodule "pyabc"]
 	path = pyabc
-	url = https://github.com/mmicko/_pyabc.git
+	url = https://github.com/super-prove-py3/_pyabc.git
 [submodule "super_prove"]
 	path = super_prove
-	url = https://github.com/mmicko/super_prove.git
+	url = https://github.com/super-prove-py3/super_prove.git
